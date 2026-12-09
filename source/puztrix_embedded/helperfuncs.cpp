@@ -166,8 +166,8 @@ void preloadImages(void)
     {
 #if CARDIMAGES || (FORCESKIN == skinDefault)
         case skinDefault:
-            ColorBackground = SCREEN.color565(253,150,0);
-            ColorForeground = SCREEN.color565(230,40,0);
+            ColorBackground = SCREEN.color565(253,170,0);
+            ColorForeground = SCREEN.color565(200,20,0);
             break;
 #endif
 #if CARDIMAGES || (FORCESKIN == skinBlackWhite)
