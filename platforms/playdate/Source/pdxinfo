@@ -1,0 +1,6 @@
+name=Puztrix
+author=Willems Davy aka Joyrider3774
+description=A remake of the Gravnic game from inside the NES Puzznic game
+bundleID=com.joyrider3774.puztrix.embedded
+version=1.0
+buildNumber=1

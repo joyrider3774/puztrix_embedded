@@ -1,0 +1,12 @@
+{
+  "id": "puztrix",
+  "title": "Puztrix",
+  "author": "Willems Davy",
+  "version": "1.0",
+  "description": "A Remake of the gravnic game from inside the NES puzznic game",
+  "genre": "Puzzle",
+  "license": "MIT",
+  "url": "https://github.com/joyrider3774/puztrix_embedded",
+  "sourceUrl": "https://github.com/joyrider3774/puztrix_embedded",
+  "sdcard": "sdcard"
+}
