@@ -6,9 +6,9 @@ Puztrix is a remake of the Gravnic game from inside the NES Puzznic game. This v
 ## Screenshots
 The game at twice its own 128x128:
 
-| Title screen | In game |
-| --- | --- |
-| ![Puztrix title screen](metadata/screenshots/title.png) | ![Puztrix in game](metadata/screenshots/ingame.png) |
+| Title screen | In game | Box art |
+| --- | --- | --- |
+| ![Puztrix title screen](metadata/screenshots/title.png) | ![Puztrix in game](metadata/screenshots/ingame.png) | <img src="metadata/boxart.png" alt="Puztrix box art" width="256"> |
 
 ## Game Features:
 - 80 levels of the original game
