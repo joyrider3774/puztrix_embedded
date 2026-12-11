@@ -413,19 +413,24 @@ static void DisplayInit(void)
 
 uint8_t Platform_GetButtons(void)
 {
-	uint8_t buttons = 0;
+	//What the first controller last said. ioPadGetData only fills in a packet when something
+	//changed since the last one, and hands back an empty one (len 0, every field 0) otherwise:
+	//read as it is that would let every held button go for a moment and put the stick in its top
+	//left corner, so an empty packet keeps what was there
+	static uint8_t buttons = 0;
 	padInfo info;
 	if (ioPadGetInfo(&info) != 0)
 		return buttons;
-	//the first controller that is connected
 	for (int i = 0; i < MAX_PADS; i++)
 	{
 		if (!info.status[i])
 			continue;
 		padData pad;
-		if (ioPadGetData(i, &pad) != 0)
-			break;
+		memset(&pad, 0, sizeof(pad));
+		if ((ioPadGetData(i, &pad) != 0) || (pad.len == 0))
+			return buttons;
 		const int x = (int)pad.ANA_L_H - 128, y = (int)pad.ANA_L_V - 128;
+		buttons = 0;
 		if (pad.BTN_LEFT || (x < -STICK_DEADZONE))
 			buttons |= BUTTON_LEFT;
 		if (pad.BTN_RIGHT || (x > STICK_DEADZONE))
@@ -442,8 +447,10 @@ uint8_t Platform_GetButtons(void)
 			buttons |= BUTTON_L;
 		if (pad.BTN_R1 || pad.BTN_R2)
 			buttons |= BUTTON_R;
-		break;
+		return buttons;
 	}
+	//no controller connected
+	buttons = 0;
 	return buttons;
 }
 
