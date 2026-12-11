@@ -27,3 +27,4 @@ __pycache__/
 # what the Windows build saves when it is started from the root of the repository
 /Puztrix.sav
 /tools/output.map
+/repo
