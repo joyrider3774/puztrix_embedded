@@ -10,6 +10,11 @@ The game at twice its own 128x128:
 | --- | --- | --- |
 | ![Puztrix title screen](metadata/screenshots/title.png) | ![Puztrix in game](metadata/screenshots/ingame.png) | <img src="metadata/boxart.png" alt="Puztrix box art" width="256"> |
 
+## Gameplay video
+[metadata/video/gameplay.mp4](metadata/video/gameplay.mp4) shows levels 1 to 3 being cleared, with sound. It was recorded
+from the [Mote port](https://github.com/joyrider3774/mote_games/tree/master/puztrix) of Puztrix for the Thumby Color, in
+Mote Studio's emulator, at 512x512 (four times the game's 128x128).
+
 ## Game Features:
 - 80 levels of the original game
 - High score saving
